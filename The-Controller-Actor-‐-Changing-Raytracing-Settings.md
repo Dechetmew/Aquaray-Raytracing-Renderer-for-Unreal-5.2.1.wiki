@@ -6,10 +6,10 @@
 - NOTE: All settings have lower and Upper Bounds hardcoded in the Shader, Modify at your own Risk
 
 ## Buttons
-**Apply Settings** - Sets all Changes and values to the Shader
-**Recompile Changes** - Forces the Editor to Recompile all Shader that were edited, Usefull for Shader Development
-**Enable Aquaray** - Replaces the Default Shading Pipeline with AquaRay
-**Disable Aquaray** - Switches back to Vannila Rendering
+**Apply Settings** - Sets all Changes and values to the Shader<br>
+**Recompile Changes** - Forces the Editor to Recompile all Shader that were edited, Usefull for Shader Development<br>
+**Enable Aquaray** - Replaces the Default Shading Pipeline with AquaRay<br>
+**Disable Aquaray** - Switches back to Vannila Rendering<br>
 
 # Settings
 ## POST - Modifies Settings Related to the Post Process Material
