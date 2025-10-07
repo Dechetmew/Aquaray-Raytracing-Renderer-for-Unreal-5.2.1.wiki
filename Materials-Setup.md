@@ -42,5 +42,19 @@ How to Get:<br>
 - Opacity
 - World Position Offset
 
-Supports: Transparency<br>
+Supports: Transparency, Two Sided Rendering<br> 
 Remarks: Surface Terminates Raypath when Opacity is above Treshold. Surface Continues Raypath when Opacity is Lower than Treshold<br>
+
+## Foliage
+How to Get:<br>
+- Shading Model: Two Sided Foliage
+- Blende Mode: Translucent
+
+### Usable Material Pins:
+- Base Color
+- Emissive Color
+- Opacity
+- World Position Offset
+
+Supports: Binary Transparency, Two Sided Rendering<br>
+Remarks: Surface Terminates Raypath when Opacity is above 0.5. Surface Continues Raypath when Opacity is below 0.5. It is recommended to reduce Transparent Surface Area by Increasing Geometry detail, especialy for areas with dense foliage like grass (Poly Count cost < Rays Per Pixel Cost)<br>
