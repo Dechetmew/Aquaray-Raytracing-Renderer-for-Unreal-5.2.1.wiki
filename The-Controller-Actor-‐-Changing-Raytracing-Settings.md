@@ -27,7 +27,7 @@
 ## RT - Settings Related to the Shader Itself
 - MAX STEPS - Maximum Amount of Main Rays per Pixel
 - Sky Visual Brightness - Adjust HDRI Sky Brightness
-- Enable Shadow Opacity - Makes Shadows from Certain Transparent Geometry Evaluate Opacity
+- Enable Shadow Opacity - Makes Shadows from Transparent Surfaces Evaluate Opacity (Applies only to Select Shading Models)
 - Enable Light Shadows on Foliage - Enables Shadows from Point Lights on Foliage
 - Detail Lighting Mode - Currently the Raytracer uses a Silly 5 Ray Kernel Sampler for More Complex Lighting. Will be replaced with proper Lighting Soon hopefully. 0=DISABLED, 1=AMBIENT OCCLUSION, 2=AMBIENT OCCLUSION + GLOW FROM EMISSIVE SURFACES
 - Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available Values
