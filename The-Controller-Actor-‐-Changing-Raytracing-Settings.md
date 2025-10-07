@@ -7,7 +7,7 @@
 
 ## Buttons
 **Apply Settings** - Sets all Changes and values to the Shader<br>
-**Recompile Changes** - Forces the Editor to Recompile all Shader that were edited, Usefull for Shader Development<br>
+**Recompile Shaders** - Forces the Editor to Recompile all Shader that were edited, Usefull for Shader Development<br>
 **Enable Aquaray** - Replaces the Default Shading Pipeline with AquaRay<br>
 **Disable Aquaray** - Switches back to Vannila Rendering<br>
 
