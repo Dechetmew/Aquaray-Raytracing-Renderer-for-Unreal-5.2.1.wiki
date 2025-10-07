@@ -21,6 +21,7 @@ Supports: Direct Lighting, Detail Lighting<br>
 Remarks: The Main Raypath Terminates when Hitting this Material<br>
 
 ## Unlit Opaque
+How to Get:<br>
 - Shading Model: Unlit
 - Blende Mode: Opaque
 
@@ -30,3 +31,16 @@ Remarks: The Main Raypath Terminates when Hitting this Material<br>
 
 Supports: Nothing<br>
 Remarks: The Main Raypath Terminates when Hitting this Material<br>
+
+## Unlit Transparent
+How to Get:<br>
+- Shading Model: Unlit
+- Blende Mode: Translucent
+
+### Usable Material Pins:
+- Emissive Color
+- Opacity
+- World Position Offset
+
+Supports: Transparency<br>
+Remarks: Surface Terminates Raypath when Opacity is High. Surface Continues Raypath when Opacity is Lower than Treshold<br>
