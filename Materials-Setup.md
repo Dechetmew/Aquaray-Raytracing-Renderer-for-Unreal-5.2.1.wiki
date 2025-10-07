@@ -43,4 +43,4 @@ How to Get:<br>
 - World Position Offset
 
 Supports: Transparency<br>
-Remarks: Surface Terminates Raypath when Opacity is High. Surface Continues Raypath when Opacity is Lower than Treshold<br>
+Remarks: Surface Terminates Raypath when Opacity is above Treshold. Surface Continues Raypath when Opacity is Lower than Treshold<br>
