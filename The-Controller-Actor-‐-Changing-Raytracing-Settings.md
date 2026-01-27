@@ -30,7 +30,7 @@
 - Fog Color - Color of Fog
 - Fog Top/Bottom Height - Height Range where Density Changes by Height (in Centimeters)
 - Fog Amount Top/Bottom - Fog Density at Top and Bottom Cutoffs (in Centimeters)
-- Water Density - These settings are related to Absorbtion effect when Underwater, zero Density disables the Effect. Note that this does not Disable Water Materials
+- Water Density - These settings are related to Absorbtion effects when Underwater, zero Density disables the Effect. Note that this does not Disable Water Materials
 - Water Level - Height of the World Water Plane in Centimeters
 - Water Color - Water Absorbtion Color
 
