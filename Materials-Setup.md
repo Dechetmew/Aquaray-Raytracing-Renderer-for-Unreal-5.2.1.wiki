@@ -83,7 +83,7 @@ How to Get:<br>
 - IOR
 
 Supports: Translucency, Absorption by Distance, Simplified Reflection<br>
-Remarks: The Raypath Continues by Refraction<br>
+Remarks: The Raypath Continues by Refraction, Acts as Thin Translucent when a Valid Backside isnt found, This is useful for Windows, Opacity acts Differently in this mode<br>
 
 ## Water
 How to Get:<br>
