@@ -41,7 +41,7 @@
 - Enable Light Shadows on Foliage - Enables Shadows from Point Lights on Foliage
 - Detail Lighting Mode - Currently the Raytracer uses a Silly 5 Ray Kernel Sampler for Short Range Lighting. Will be replaced with proper Lighting Soon hopefully. 0=DISABLED, 1=AMBIENT OCCLUSION, 2=AMBIENT OCCLUSION + GLOW FROM EMISSIVE SURFACES
 - Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available Values
-- Render Distance - Defines Main Ray Lenght in Meters, Works as Render Distance or Far Clipping Distance
+- Render Distance - Defines Main Ray Lenght in Meters, Works as Render Distance or Far Clipping Distance, in Centimeters
 
 ## ENGINE - Quick Engine Settings
 Max Framerate - Caps out at 120fps, should be Set slightly above Vsync Target
