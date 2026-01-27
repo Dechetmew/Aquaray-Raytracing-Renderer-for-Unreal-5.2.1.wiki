@@ -35,7 +35,7 @@
 - Water Color - Water Absorbtion Color
 
 ## RT - Settings Related to the Shader Itself
-- MAX STEPS - Maximum Amount of Main Rays per Pixel
+- MAX STEPS - Maximum Amount of Ray Steps per Pixel
 - Sky Visual Brightness - Adjust HDRI Sky Brightness
 - Enable Shadow Opacity - Makes Shadows from Transparent Surfaces Evaluate Opacity (Applies only to Select Shading Models)
 - Enable Light Shadows on Foliage - Enables Shadows from Point Lights on Foliage
