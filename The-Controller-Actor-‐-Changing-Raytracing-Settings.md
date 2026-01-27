@@ -19,7 +19,7 @@
 - Shader - Sets what Post Process Material is Used
 
 ## WORLD - Modifies Settings Related to the Scene
-- Sky Texture - Sets a HDRI Backdrop
+- Sky Texture - Sets aN HDR Backdrop
 - Sky Texture Rotation - Rotates the Sky Texture
 - Disable Built-In Skylight - Disables the Skylight Actor Attached to the Controller
 - Primary Light Exponent - Sun/Moon Intensity Multiplier
