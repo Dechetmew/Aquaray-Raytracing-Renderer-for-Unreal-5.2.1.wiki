@@ -13,19 +13,16 @@
 
 # Settings
 ## POST - Modifies Settings Related to the Post Process Material
-- Use Bloom - Enables Bloom
 - Exposure - Adjusts Exposure
-- Bloom Intensity - Adjusts Bloom
-- Shader - Sets what Post Process Material is Used
 
 ## WORLD - Modifies Settings Related to the Scene
 - Sky Texture - Sets an HDR Backdrop
 - Sky Texture Rotation - Rotates the Sky Texture
 - Disable Built-In Skylight - Disables the Skylight Actor Attached to the Controller
 - Primary Light Exponent - Sun/Moon Intensity Multiplier
-- Primary Light Color - Sets the Sun/Moon Light Color
+- Primary Light Color - Sets the Sun/Moon Light Color (in Kilolux)
 - Primary Light Direction/Height - Sets the Sun/Moon Direction
-- Ambient Light Color - Color used in Shadowed Areas
+- Ambient Light Color - Color used in Shadowed Areas (in Kilolux)
 - Fog Density - Overall Density of Height Fog. Zero Disables Fog Evaluation
 - Fog Color - Color of Fog
 - Fog Top/Bottom Height - Height Range where Density Changes by Height (in Centimeters)
@@ -35,13 +32,12 @@
 - Water Color - Water Absorbtion Color
 
 ## RT - Settings Related to the Shader Itself
-- MAX STEPS - Maximum Amount of Ray Steps per Pixel
+- MAX STEPS - Maximum Amount of Raypath Steps per Pixel
 - Sky Visual Brightness - Adjust HDRI Sky Brightness
-- Enable Shadow Opacity - Makes Shadows from Transparent Surfaces Evaluate Opacity (Applies only to Select Shading Models)
-- Enable Light Shadows on Foliage - Enables Shadows from Point Lights on Foliage
 - Detail Lighting Mode - Currently the Raytracer uses a Silly 5 Ray Kernel Sampler for Short Range Lighting. Will be replaced with proper Lighting Soon hopefully. 0=DISABLED, 1=AMBIENT OCCLUSION, 2=AMBIENT OCCLUSION + EMISSIVE GLOW
-- Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available Values
+- Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available modes
 - Render Distance - Defines Main Ray Lenght in Meters, Works as Render Distance or Far Clipping Distance, in Centimeters
+- Shadow Trace Dist - Defines Shadow Ray Lenght, any Meshes too far dont cast shadows
 
 ## ENGINE - Quick Engine Settings
 Max Framerate - Caps out at 120fps, should be Set slightly above Vsync Target
