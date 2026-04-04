@@ -1,4 +1,4 @@
-There are currently only three types of Lights Supported: World, Ambient, Sphere and Cone Lights.
+There are currently only four types of Lights Supported: World, Ambient, Sphere and Cone Lights.
 For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons.
 
 ## World Light
