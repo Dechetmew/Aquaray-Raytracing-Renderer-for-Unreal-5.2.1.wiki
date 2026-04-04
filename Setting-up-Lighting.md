@@ -13,10 +13,12 @@ Amount of Light in Shadowed Areas is set inside The Controller Actor
 - Ambient Light Color (values should be around 0.15)
 
 ## Sphere Lights
-Only The following values are Usable:
 - Light Color
 - Attenuation Radius
 (You can also set Intensity but its not recommended)
+
+## Cone Lights
+TBD
 
 ### Figuring out the Color Value
 To get the Light Color correct, you must measure how much the surrounding surfaces lit by the Light in Kilolux:
