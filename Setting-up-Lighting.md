@@ -2,7 +2,7 @@ There are currently only four types of Lights Supported: World, Ambient, Sphere 
 For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons.
 
 ## World Light
-The Primary color and Direction is set in The Controller actor using the Following Settings:
+The World Light color and Direction is set in The Controller actor using the Following Settings:
 - Primary Light Color (1.0 = 100 kilolux)
 - Primary Light Exponent (Multiplies Light Color by this Value)
 - Primary Light Direction
