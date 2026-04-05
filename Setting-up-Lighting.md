@@ -13,12 +13,17 @@ Amount of Light in Shadowed Areas is set inside The Controller Actor
 - Ambient Light Color (values should be around 0.15)
 
 ## Sphere Lights
+These Light are Traced in a Full sphere, use only when you need lighting in a Full sphere. The following values are usable:
 - Light Color
 - Attenuation Radius
 (You can also set Intensity but its not recommended)
 
 ## Cone Lights
-TBD
+These lights are Traced in a Cone, with the Cone Being Reversible up to almost 180 degrees. This allows controling the exclusion area where Rays arent traced, saving on Performance. The following values are usable:
+- Light Color
+- Attenuation Radius
+- Outer Cone Angle (0 = degrees, 61.5 = about 90 degrees, 80 = almost 180 degrees)
+(You can also set Intensity but its not recommended)
 
 ### Figuring out the Color Value
 To get the Light Color correct, you must measure how much the surrounding surfaces lit by the Light in Kilolux:
