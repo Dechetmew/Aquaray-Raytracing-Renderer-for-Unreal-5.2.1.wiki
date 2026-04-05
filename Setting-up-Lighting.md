@@ -33,7 +33,7 @@ To get the Light Color correct, you must measure how much the surrounding surfac
 - Increase or Decrease the Light Color amount until the resulting Environment color is Matching your reference
 PS: It is recommended to tune Lighting with a White Surface
 
-My (probably inaccurate) method of converting RGB to Average Kilolux is: x = ((r / 255) + (g / 255) + (b / 255) / 3) * 100
+My (probably inaccurate) method of converting RGB to Average Kilolux is: x = ((r / 255) + (g / 255) + (b / 255) / 3) * 100<br>
 Refer to the Chart Below:
 
 ON GROUND VALUES (AVERAGE)
