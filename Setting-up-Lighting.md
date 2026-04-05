@@ -13,7 +13,7 @@ Amount of Light in Shadowed Areas is set inside The Controller Actor
 - Ambient Light Color (values should be around 0.15)
 
 ## Sphere Lights
-These Light are Traced in a Full sphere, use only when you need 360 Lighting. The following values are usable:
+These Light are Traced in a Full sphere, use only when you need 360 Degree Lighting. The following values are usable:
 - Light Color
 - Attenuation Radius
 (You can also set Intensity but its not recommended)
