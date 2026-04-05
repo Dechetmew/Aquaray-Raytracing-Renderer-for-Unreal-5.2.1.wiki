@@ -30,7 +30,7 @@ To get the Light Color correct, you must measure how much the surrounding surfac
 - Inside the Controller actor, set the Exposure Multiplier to one (Default).
 - Screenshot and paste an Image of the Scene into your Image Editing Software of Choice (Like Paint.net or something like that)
 - Measure the RGB values of a lit surface. An RGB value of 255,255,255 corresponds to 100,100,100 kilolux.
-- Increase or Decrease the Light Color amount until the resulting Environment color is Matching your reference
+- Increase or Decrease the Light Color amount until the resulting Environment color is Matching your reference<br>
 PS: It is recommended to tune Lighting with a White Surface
 
 My (probably inaccurate) method of converting RGB to Average Kilolux is: x = ((r / 255) + (g / 255) + (b / 255) / 3) * 100<br>
