@@ -23,16 +23,17 @@ Remarks: The Raypath Terminates when Hitting this Material<br>
 ## Foliage
 How to Get:<br>
 - Shading Model: Two Sided Foliage
-- Blend Mode: Translucent
+- Blend Mode: Masked
 
 ### Usable Material Pins:
 - Base Color
 - Emissive Color
-- Opacity
+- Opacity Mask
+- Normal
 - World Position Offset
 
-Supports: Boolean Opacity, Foliage-Specific Lighting<br>
-Remarks: The Raypath Continues until it Hits an Opaque Part of the Texture, Raypath stops Evaluating Foliage after too many Foliage Hits. I recommend Reducing Transparent Surface Area by Increasing Geometry detail, especialy for areas with dense foliage like grass (Poly Count cost < Rays Per Pixel Cost)<br>
+Supports: Masked Opacity, Foliage-Specific Lighting<br>
+Remarks: You must disable Tangent Space Normal and Force a World-Space Normal (like 0,0,1 for grass) in The Material Graph to get Correct Lighting<br>
 
 ## Dielectric Mirror
 How to Get:<br>
@@ -118,8 +119,7 @@ Remarks: The Raypath Terminates when Hitting this Material<br>
 ## Unlit Transparent
 How to Get:<br>
 - Shading Model: Unlit
-- Blende Mode: Translucent
-- Two Sided: Enable if Needed
+- Blend Mode: Translucent
 
 ### Usable Material Pins:
 - Emissive Color
