@@ -10,4 +10,4 @@ Note: These versions may have a lot of bugs or might not even work
 ### RayTracingPrimaryRays.cpp
 - Overwrite the Whole file with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/RayTracing/RayTracingPrimaryRays.cpp)
 ### Shaders
-Add all shaders from [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/tree/main/Engine/Shaders/Private/Raytracing) into Engine/Shaders/Private/RayTracing
+- Add all shaders from [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/tree/main/Engine/Shaders/Private/Raytracing) into Engine/Shaders/Private/RayTracing
