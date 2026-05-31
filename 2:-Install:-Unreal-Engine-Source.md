@@ -15,8 +15,8 @@ This will download dependencies and create the Visual Studio Solution file (.sln
 6. **In the Solution explorer, Right click the UE5 project and hit Build**<br>
 Close all other applications to free up RAM, this will allow more processes and faster Compilation.<br>
 Even on a Fast drive this will take a few hours.<br>
-7. **When it Finishes, In the Solution Explorer right click the UE5 project and click "Debug->Start New Instance" to Run Unreal Engine**<br>
 If you get "Error C4756 Overflow in Constant Arithmetic" after Compilation, you will have to apply fixes from the Next page.
+7. **When it Finishes, In the Solution Explorer right click the UE5 project and click "Debug->Start New Instance" to Run Unreal Engine**<br>
 8. **After Compilation, The Executable will be generated at Engine\Binaries\Win64\UnrealEditor.exe. You can create a Shortcut so you can Launch it from Desktop. You can Optionaly launch it to test if the Engine is working.**<br>
 
 # Tips for Beginners
