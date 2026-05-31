@@ -5,11 +5,11 @@ Note: According to what I know the correct Solution would be to use the Correct 
 - This Error will appear in Random areas. It is caused by the compiler not liking INFINITY
 - To fix it, replace INFINITY with std::numeric_limits<float>::infinity(); in the following files:
 ```
-RenderGraphPrivate.cpp(line 200)
-PeakPicker.cpp(line 17)
-LiveLinkClient.cpp(line 1711)
-PoseSearchLibrary.cpp(line 29)
-NNEQAUnitTestOpUnary.cpp(line 209)
+RenderGraphPrivate.cpp (line 200)
+PeakPicker.cpp (line 17)
+LiveLinkClient.cpp (line 1711)
+PoseSearchLibrary.cpp (line 29)
+NNEQAUnitTestOpUnary.cpp (line 209)
 ```
 
 # Engine Crashes
