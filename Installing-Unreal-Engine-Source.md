@@ -9,7 +9,7 @@ https://github.com/EpicGames/UnrealEngine/tree/5.2.1-release
 I recommend making a directory in the Drive root to avoid hitting the Path Lenght Limit (eg. C:\UE-5-2-1).<br>
 Please use a fast SSD drive otherwise the compilation may take large amounts of time (It took around 15 hours on my HDD).<br>
 4. **Run Setup.bat, then GenerateProjectFiles.bat**<br>
-This will download dependencies and create the Visual Studio Solution file. (.sln)
+This will download dependencies and create the Visual Studio Solution file (.sln).
 5. **Open Visual Studio and load UE5.sln**<br>
 6. **In the Solution explorer, Right click the UE5 project and hit Build**<br>
 Close all other applications to free up RAM, this will allow more processes and faster Compilation<br>
