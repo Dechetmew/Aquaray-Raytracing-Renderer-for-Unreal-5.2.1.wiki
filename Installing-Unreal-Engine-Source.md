@@ -20,17 +20,17 @@ Note: In the future, I will set up a Proper Unreal Engine Fork. As of now Instal
 
 # Tips for Beginners
 1. If you decide to implement your own Modifications to Unreal, it is good practice to mark all locations you edited. For example I always add a comment using my name as a Keyword and optionaly what I changed. Later I can Search "ADM8" to find and Track all modifications I have applied.
-`if (bIsAquaRay) //ADM8 Adds shaders from AquaRay.cpp`
-`{`
-	`if (!IsForwardShadingEnabled(ShaderPlatform))`
-	`{`
-		`ViewFamily.EngineShowFlags.SetAquaRay(true);`
-		`for (const FViewInfo& View : Views)`
-		`{`
-			`AquaRayPrepareRayTracing(View, RayGenShaders);`
-		`}`
-	`}`
-`}`
+`if (bIsAquaRay) //ADM8 Adds shaders from AquaRay.cpp
+{
+	if (!IsForwardShadingEnabled(ShaderPlatform))
+	{
+		ViewFamily.EngineShowFlags.SetAquaRay(true);
+		for (const FViewInfo& View : Views)
+		{
+			AquaRayPrepareRayTracing(View, RayGenShaders);
+		}
+	}
+}`
 
 2. Do not update any Packages. You will get warnings about packages with Vulnerabilities, but they are safe to ignore in this case as they dont affect the Engine. Using newer Packages will cause compilation errors as the Source Code is adapted only to packages it was originaly created with.
 3. Some changes might trigger Recompilations of larger parts of the Engine. Be careful what you edit and be Patient.
