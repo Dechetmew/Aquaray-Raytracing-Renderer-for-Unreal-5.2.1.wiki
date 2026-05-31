@@ -1,8 +1,8 @@
 Note: In the future, I will set up a Proper Unreal Engine Fork. As of now Installation of the Renderer is Manual.
 
 1. You will require a Source Build of Unreal Engine. Follow Instructions on the Following pages:<br>
-<sup>- https://www.unrealengine.com/en-US/ue-on-github</sub><br>
-<sup>- https://dev.epicgames.com/documentation/en-us/unreal-engine/building-unreal-engine-from-source</sub><br>
+<sup>- https://www.unrealengine.com/en-US/ue-on-github<br>
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/building-unreal-engine-from-source</sub><br>
 2. After Gaining access, Download UE 5.2.1
 - https://github.com/EpicGames/UnrealEngine/tree/5.2.1-release
 3. Make a New directory and extract the source code
