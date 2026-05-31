@@ -3,10 +3,13 @@ Note: According to what I know the correct Solution would be to use the Correct 
 
 ### error C4756: overflow in constant arithmetic
 - This Error will appear in Random areas. It is caused by the compiler not liking INFINITY
-- To fix it, replace INFINITY with this where needed:
+- To fix it, replace INFINITY with std::numeric_limits<float>::infinity(); in the following files:
 ```
-std::numeric_limits<float>::infinity(); //for floats
-std::numeric_limits<int>::infinity(); //for intergers
+RenderGraphPrivate.cpp(200)
+PeakPicker.cpp(17)
+LiveLinkClient.cpp(1711)
+PoseSearchLibrary.cpp(29)
+NNEQAUnitTestOpUnary.cpp(209)
 ```
 
 # Engine Crashes
