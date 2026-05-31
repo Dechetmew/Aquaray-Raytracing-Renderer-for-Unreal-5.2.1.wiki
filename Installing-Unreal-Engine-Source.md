@@ -6,8 +6,8 @@ https://dev.epicgames.com/documentation/en-us/unreal-engine/building-unreal-engi
 2. **After Gaining access, Download UE 5.2.1**<br>
 https://github.com/EpicGames/UnrealEngine/tree/5.2.1-release
 3. **Make a New directory and extract the source code**<br>
-I recommend making a directory in the Drive root to avoid hitting the Path Lenght Limit (eg. C:\UE-5-2-1)
-Please use a fast SSD drive otherwise the compilation may take large amounts of time (It took around 15 hours on my HDD)
+I recommend making a directory in the Drive root to avoid hitting the Path Lenght Limit (eg. C:\UE-5-2-1)<br>
+Please use a fast SSD drive otherwise the compilation may take large amounts of time (It took around 15 hours on my HDD)<br>
 4. **Run Setup.bat, then GenerateProjectFiles.bat**<br>
 This will download dependencies and create the Visual Studio Solution file. (.sln)
 5. **Open Visual Studio and load UE5.sln**<br>
