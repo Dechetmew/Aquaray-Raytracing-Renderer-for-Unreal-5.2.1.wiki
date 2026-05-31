@@ -19,7 +19,7 @@ If you get "Error C4756 Overflow in Constant Arithmetic" after Compilation, you 
 8. **After Compilation, The Executable will be generated at Engine\Binaries\Win64\UnrealEditor.exe. You can create a Shortcut so you can Launch it from Desktop. You can Optionaly launch it to test if the Engine is working.**<br>
 
 # Tips for Beginners
-1. If you decide to implement your own Modifications to Unreal, it is good practice to mark all locations you edited. For example I always add a comment using my name as a Keyword and optionaly what I changed. Later I can Search "ADM8" to find and Track all modifications I have applied.
+1. If you decide to implement your own Modifications to Unreal, it is good practice to mark all locations you edited. For example I always add a comment using my name as a Keyword and optionaly what I changed. Later I can Search the Source code for "ADM8" to find and Track all modifications I have applied.
 ```
 if (bIsAquaRay) //ADM8 Adds shaders from AquaRay.cpp
 {
