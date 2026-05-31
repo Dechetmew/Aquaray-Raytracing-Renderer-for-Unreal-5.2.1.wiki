@@ -11,7 +11,14 @@ LiveLinkClient.cpp (line 1711)
 PoseSearchLibrary.cpp (line 29)
 NNEQAUnitTestOpUnary.cpp (line 209)
 ```
-- Other files with this error seem to be Insignificant
+- For attention_fusion_helper.h (line 767) in NNE and NNI, these files arent Editable in Visual Studio.
+- Find them at:
+```
+Engine\Plugins\Experimental\NNE\Source\ThirdParty\onnxruntime\Onnxruntime\Private\core\optimizer
+Engine\Plugins\Experimental\NNI\Source\ThirdParty\ORT_4_1\Private\core\optimizer
+
+```
+And use Notepad to apply the fix
 
 # Engine Crashes
 ### Illegal call to StaticFindObjectFast() while serializing object data or garbage collecting!
