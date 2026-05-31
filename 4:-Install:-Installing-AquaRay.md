@@ -1,6 +1,6 @@
 *This page will be finished when v13 gets Released*
 
-# Installing Legacy Versions v12 and Lower
+# Installing ~~Legacy~~ Versions v12 and Lower
 Note: These versions may have a lot of bugs or might not even work
 
 ### DeferredShadingRenderer.h
