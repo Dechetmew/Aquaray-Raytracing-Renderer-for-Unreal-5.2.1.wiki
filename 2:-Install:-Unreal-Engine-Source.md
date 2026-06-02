@@ -12,7 +12,7 @@ Please use a fast SSD drive otherwise the compilation may take large amounts of 
 4. **Run Setup.bat, then GenerateProjectFiles.bat**<br>
 This will download dependencies and create the Visual Studio Solution file (.sln).
 5. **Open Visual Studio and load UE5.sln**<br>
-6. **In the Solution explorer, Right click "Solution UE5" and hit Build**<br>
+6. **In the Solution explorer, Right click "UE5" and hit Build**<br>
 Close all other applications to free up RAM, this will allow more processes and faster Compilation.<br>
 Even on a Fast drive this will take a few hours.<br>
 If you get "Error C4756 Overflow in Constant Arithmetic" after Compilation, you will have to apply fixes from the Next page.
