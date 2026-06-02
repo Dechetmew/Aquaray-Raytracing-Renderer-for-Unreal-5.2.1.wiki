@@ -14,8 +14,8 @@ NNEQAUnitTestOpUnary.cpp (line 209)
 - For attention_fusion_helper.h (line 767) in NNE and NNI, these files arent Editable in Visual Studio.
 - Find them at:
 ```
-Engine\Plugins\Experimental\NNE\Source\ThirdParty\onnxruntime\Onnxruntime\Private\core\optimizer
-Engine\Plugins\Experimental\NNI\Source\ThirdParty\ORT_4_1\Private\core\optimizer
+Engine\Plugins\Experimental\NNE\Source\ThirdParty\onnxruntime\Onnxruntime\Private\core\optimizer\attention_fusion_helper.h
+Engine\Plugins\Experimental\NNI\Source\ThirdParty\ORT_4_1\Private\core\optimizer\attention_fusion_helper.h
 
 ```
 And use Notepad to apply the fix
