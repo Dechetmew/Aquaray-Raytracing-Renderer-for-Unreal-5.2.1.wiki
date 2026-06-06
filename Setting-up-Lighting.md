@@ -1,6 +1,7 @@
-There are currently only four types of Lights Supported: World, Ambient, Sphere and Cone Lights.<br>
-For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons.<br>
-It is not recommended to edit Intensity in Point Lights<br>
+- There are currently only four types of Lights Supported: World, Ambient, Sphere and Cone Lights
+- For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons
+- It is not recommended to edit Intensity in Point Lights
+- Exclusion radius is used to Exclude a Small area Around the Point Light from Geometry, so Objects can be placed into the Point Light Position Without affecting Lighting
 
 ## World Light
 The World Light color and Direction are set in The Controller actor using the Following Settings:
