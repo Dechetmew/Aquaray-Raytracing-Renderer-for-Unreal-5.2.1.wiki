@@ -36,11 +36,11 @@ My (probably inaccurate) method of converting RGB to Average Kilolux is: x = ((r
 Refer to the Chart Below:
 
 ON GROUND VALUES (AVERAGE)
-Clear sun      = 1.000f  - 100.0 kilolux<br>
-Slight haze    = 0.800f  -  80.0 kilolux<br>
-Light Clouds   = 0.350f  -  35.0 kilolux<br>
-Skylight       = 0.175f  -  17.0 kilolux<br>
-Overcast       = 0.100f  -  10.0 kilolux<br>
-Heavy overcast = 0.055f  -   5.5 kilolux<br>
-Office Light   = 0.040f  -   0.4 kilolux<br>
-Moonlight      = 0.0000025f  0.00025 kilolux<br>
+Clear sun      = 1.000f - 100.0 kilolux<br>
+Slight haze    = 0.800f - 80.0 kilolux<br>
+Light Clouds   = 0.350f - 35.0 kilolux<br>
+Skylight       = 0.175f - 17.0 kilolux<br>
+Overcast       = 0.100f - 10.0 kilolux<br>
+Heavy overcast = 0.055f - 5.5 kilolux<br>
+Office Light   = 0.040f - 0.4 kilolux<br>
+Moonlight      = 0.0000025f - 0.00025 kilolux<br>
