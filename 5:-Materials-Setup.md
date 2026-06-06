@@ -65,8 +65,8 @@ How to Get:<br>
 - World Position Offset
 
 Supports: Masked Opacity, Foliage-Specific Lighting<br>
-Raypath: Terminates when Hitting this Material<br>
 Remarks: You must disable Tangent Space Normal and Force a World-Space Normal (like 0,0,1 for grass) in The Material Graph to get Correct Lighting<br>
+Raypath: Terminates when Hitting this Material<br>
 
 ## Translucent
 How to Get:<br>
