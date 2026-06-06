@@ -1,5 +1,6 @@
-There are currently only four types of Lights Supported: World, Ambient, Sphere and Cone Lights.
-For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons.
+There are currently only four types of Lights Supported: World, Ambient, Sphere and Cone Lights.<br>
+For Point Lights, Distance Falloff is calculated by Radius for Performance Reasons.<br>
+It is not recommended to edit Intensity in Point Lights<br>
 
 ## World Light
 The World Light color and Direction are set in The Controller actor using the Following Settings:
@@ -16,14 +17,12 @@ Amount of Light in Shadowed Areas is set inside The Controller Actor
 These Light are Traced in a Full sphere, use only when you need 360 Degree Lighting. The following values are usable:
 - Light Color
 - Attenuation Radius
-(You can also set Intensity but its not recommended)
 
 ## Cone Lights
 These lights are Traced in a Cone, with the Cone Being Reversible up to almost 180 degrees. This allows controling the exclusion area where Rays arent traced, saving on Performance. The following values are usable:
 - Light Color
 - Attenuation Radius
 - Outer Cone Angle (0 = degrees, 61.5 = about 90 degrees, 80 = almost 180 degrees)
-(You can also set Intensity but its not recommended)
 
 ### Figuring out the Color Value
 To get the Light Color correct, you must measure how much the surrounding surfaces lit by the Light in Kilolux:
