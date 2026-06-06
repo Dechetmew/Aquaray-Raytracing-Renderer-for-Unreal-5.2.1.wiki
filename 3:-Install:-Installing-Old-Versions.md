@@ -1,5 +1,5 @@
-# Installing ~~Legacy~~ Versions v12.1 and Lower
-Note: These versions may have a lot of bugs or might not even work
+# Installing Legacy Versions (v12.1 and Lower)
+Note: These versions can have a lot of bugs :)
 
 ### DeferredShadingRenderer.h
 - Overwrite RenderRayTracingPrimaryRaysView() Function Declaration at line 1083 with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/DeferredShadingRenderer.h)
