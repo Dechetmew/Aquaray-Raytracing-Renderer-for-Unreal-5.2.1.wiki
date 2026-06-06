@@ -15,6 +15,16 @@
 ## POST - Modifies Settings Related to the Post Process Material
 - Exposure - Adjusts Exposure
 
+## RT - Settings Related to the Shader Itself
+- MAX STEPS - Maximum Amount of Raypath Steps per Pixel
+- Sky Visual Brightness - Adjust HDRI Sky Brightness
+- Ambient Occlusion - Enables a Simple 5-Ray AO Sampler in Dielectric
+- Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available modes
+- Render Distance - Defines Main Ray Lenght in Meters, Works as Render Distance or Far Clipping Distance, in Centimeters
+- Shadow Trace Dist - Defines Shadow Ray Lenght, any Meshes too far dont cast shadows
+- Reflected Direct Lighting - Enables RDL for World Light
+- Reflected Direct Point Lighting - Enables RDL for Point Lights
+
 ## WORLD - Modifies Settings Related to the Scene
 - Sky Texture - Sets an HDR Backdrop
 - Sky Texture Rotation - Rotates the Sky Texture
@@ -27,17 +37,6 @@
 - Fog Color - Color of Fog
 - Fog Top/Bottom Height - Height Range where Density Changes by Height (in Centimeters)
 - Fog Amount Top/Bottom - Fog Density at Top and Bottom Cutoffs (in Centimeters)
-- Water Density - These settings are related to Absorbtion effects when Underwater, zero Density disables the Effect. Note that this does not Disable Water Materials
-- Water Level - Height of the World Water Plane in Centimeters
-- Water Color - Water Absorbtion Color
-
-## RT - Settings Related to the Shader Itself
-- MAX STEPS - Maximum Amount of Raypath Steps per Pixel
-- Sky Visual Brightness - Adjust HDRI Sky Brightness
-- Detail Lighting Mode - Currently the Raytracer uses a Silly 5 Ray Kernel Sampler for Short Range Lighting. Will be replaced with proper Lighting Soon hopefully. 0=DISABLED, 1=AMBIENT OCCLUSION, 2=AMBIENT OCCLUSION + EMISSIVE GLOW
-- Debug Viewmode - Switches between Various Debug Visualisations. Refer to AquarayMain.usf (at the bottom of the file) for All Available modes
-- Render Distance - Defines Main Ray Lenght in Meters, Works as Render Distance or Far Clipping Distance, in Centimeters
-- Shadow Trace Dist - Defines Shadow Ray Lenght, any Meshes too far dont cast shadows
 
 ## ENGINE - Quick Engine Settings
 Max Framerate - Caps out at 120fps, should be Set slightly above Vsync Target
