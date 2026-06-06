@@ -20,27 +20,11 @@ How to Get:<br>
 Supports: Direct Lighting, Ambient Occlusion<br>
 Raypath: Terminates when Hitting this Material<br>
 
-## Foliage
-How to Get:<br>
-- Shading Model: Two Sided Foliage
-- Blend Mode: Masked
-
-### Usable Material Pins:
-- Base Color
-- Emissive Color
-- Opacity Mask
-- Normal
-- World Position Offset
-
-Supports: Masked Opacity, Foliage-Specific Lighting<br>
-Raypath: Terminates when Hitting this Material<br>
-Remarks: You must disable Tangent Space Normal and Force a World-Space Normal (like 0,0,1 for grass) in The Material Graph to get Correct Lighting<br>
-
 ## Dielectric Mirror
 How to Get:<br>
 - Shading Model: Default Lit
 - Blend Mode: Opaque
-- Set Roughness below 0.5
+- Set Roughness to 0
 - Set Metallic to 0
 
 ### Usable Material Pins:
@@ -56,7 +40,7 @@ Raypath: Continues by Reflection<br>
 How to Get:<br>
 - Shading Model: Default Lit
 - Blend Mode: Opaque
-- Set Roughness below 0.5
+- Set Roughness to 0
 - Set Metallic to 1
 
 ### Usable Material Pins:
@@ -67,6 +51,22 @@ How to Get:<br>
 
 Supports: Reflection<br>
 Raypath: Continues by Reflection<br>
+
+## Foliage
+How to Get:<br>
+- Shading Model: Two Sided Foliage
+- Blend Mode: Masked
+
+### Usable Material Pins:
+- Base Color
+- Emissive Color
+- Opacity Mask
+- Normal
+- World Position Offset
+
+Supports: Masked Opacity, Foliage-Specific Lighting<br>
+Raypath: Terminates when Hitting this Material<br>
+Remarks: You must disable Tangent Space Normal and Force a World-Space Normal (like 0,0,1 for grass) in The Material Graph to get Correct Lighting<br>
 
 ## Translucent
 How to Get:<br>
