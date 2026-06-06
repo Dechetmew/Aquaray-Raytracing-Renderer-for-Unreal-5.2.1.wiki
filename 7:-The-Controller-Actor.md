@@ -1,4 +1,4 @@
-# How to Use the Controller actor
+# The Controller Actor ‐ Changing Scene and Rendering Settings
 
 - Currently the Raytracer is controlled using a Blueprint actor that must be placed in the scene
 - You can find the Actor inside the Example Project
