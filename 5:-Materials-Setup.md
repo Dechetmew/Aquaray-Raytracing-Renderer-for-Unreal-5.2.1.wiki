@@ -1,6 +1,6 @@
 # How to Set Up Shading Models
-- Materials In Aquaray Work Differently than in Vannila Unreal Engine<br>
-- Currently only Shading Models present here Are Supported. More to come in the Future<br>
+- Materials In Aquaray Work Differently than Standard Unreal Engine Rendering<br>
+- Currently only Shading Models and Features present here Are Supported. More to come in the Future<br>
 - You can see examples of these Materials in The Sample Project
 
 ## Dielectric
