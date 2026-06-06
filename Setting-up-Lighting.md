@@ -17,12 +17,14 @@ Amount of Light in Shadowed Areas is set inside The Controller Actor
 These Light are Traced in a Full sphere, use only when you need 360 Degree Lighting. The following values are usable:
 - Light Color
 - Attenuation Radius
+- Exclusion Radius (Controlled via Source Radius Value)
 
 ## Cone Lights
 These lights are Traced in a Cone, with the Cone Being Reversible up to almost 180 degrees. This allows controling the exclusion area where Rays arent traced, saving on Performance. The following values are usable:
 - Light Color
 - Attenuation Radius
 - Outer Cone Angle (0 = degrees, 61.5 = about 90 degrees, 80 = almost 180 degrees)
+- Exclusion Radius (Controlled via Source Radius Value)
 
 ### Figuring out the Color Value
 To get the Light Color correct, you must measure how much the surrounding surfaces lit by the Light in Kilolux:
