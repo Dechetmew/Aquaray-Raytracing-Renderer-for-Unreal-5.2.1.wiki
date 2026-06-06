@@ -49,7 +49,7 @@ How to Get:<br>
 - Normal
 - World Position Offset
 
-Supports: Reflection<br>
+Supports: Reflection, Glare<br>
 Raypath: Continues by Reflection<br>
 
 ## Foliage
@@ -81,7 +81,7 @@ How to Get:<br>
 - World Position Offset
 - IOR
 
-Supports: Translucency, Absorption by Distance, Simplified Reflection<br>
+Supports: Translucency, Absorption by Distance, Simplified Reflection, Glare<br>
 Remarks: Refraction is not Physicaly accurate as this Version of the renderer cant handle Total Internal Reflection<br>
 Raypath: Continues by Refraction when Hitting this Material<br>
 
@@ -97,7 +97,7 @@ How to Get:<br>
 - Normal (Reflections Only)
 - World Position Offset
 
-Supports: Translucency, Tint, Simplified Reflection<br>
+Supports: Translucency, Tint, Simplified Reflection, Glare<br>
 Remarks: Normal Maps in Refraction are not supported as the Refraction Pipeline is not Complete<br>
 Raypath: Continues by Incident Vector<br>
 
@@ -114,7 +114,7 @@ How to Get:<br>
 - World Position Offset
 - IOR
 
-Supports: Translucency, Absorption by Distance, Simplified Refraction<br>
+Supports: Translucency, Absorption by Distance, Simplified Refraction, Glare<br>
 Remarks: Refraction is not Physicaly accurate as this Version of the renderer cant handle Total Internal Reflection<br>
 Raypath: Continues by Reflection<br>
 
