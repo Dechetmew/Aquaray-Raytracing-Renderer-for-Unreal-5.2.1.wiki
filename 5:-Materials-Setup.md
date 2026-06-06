@@ -1,4 +1,4 @@
-# How to Set Up Shading Models
+# Creating Materials
 - Materials In Aquaray Work Differently than Standard Unreal Engine Rendering<br>
 - Currently only Shading Models and Features present here Are Supported. More to come in the Future<br>
 - You can see examples of these Materials in The Sample Project
