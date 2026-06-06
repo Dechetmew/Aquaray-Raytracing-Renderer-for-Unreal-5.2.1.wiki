@@ -17,8 +17,8 @@ How to Get:<br>
 - Normal
 - World Position Offset
 
-Supports: Direct Lighting, Detail Lighting<br>
-Remarks: The Raypath Terminates when Hitting this Material<br>
+Supports: Direct Lighting, Ambient Occlusion<br>
+Raypath: Terminates when Hitting this Material<br>
 
 ## Foliage
 How to Get:<br>
@@ -33,6 +33,7 @@ How to Get:<br>
 - World Position Offset
 
 Supports: Masked Opacity, Foliage-Specific Lighting<br>
+Raypath: Terminates when Hitting this Material<br>
 Remarks: You must disable Tangent Space Normal and Force a World-Space Normal (like 0,0,1 for grass) in The Material Graph to get Correct Lighting<br>
 
 ## Dielectric Mirror
@@ -44,13 +45,12 @@ How to Get:<br>
 
 ### Usable Material Pins:
 - Base Color
-- Roughness (from 0.0 to 0.5 range)
 - Emissive Color
 - Normal
 - World Position Offset
 
-Supports: Direct Lighting, Reflection, Fresnel<br>
-Remarks: The Raypath Continues by Reflection when Hitting this Material, Roughness also Controls Fresnel<br>
+Supports: Direct Lighting, Reflection, Glare<br>
+Raypath: Continues by Reflection<br>
 
 ## Metallic Mirror
 How to Get:<br>
@@ -61,13 +61,12 @@ How to Get:<br>
 
 ### Usable Material Pins:
 - Base Color
-- Roughness (from 0.0 to 0.01 range, acts weirdly as of now)
 - Emissive Color
 - Normal
 - World Position Offset
 
-Supports: Reflection, Fresnel<br>
-Remarks: The Raypath Continues by Reflection when Hitting this Material, Roughness also Controls Fresnel<br>
+Supports: Reflection<br>
+Raypath: Continues by Reflection<br>
 
 ## Translucent
 How to Get:<br>
@@ -78,53 +77,71 @@ How to Get:<br>
 ### Usable Material Pins:
 - Base Color
 - Emissive Color
-- Opacity (Used as Absorbtion)
 - Normal
 - World Position Offset
 - IOR
 
 Supports: Translucency, Absorption by Distance, Simplified Reflection<br>
-Remarks: The Raypath Continues by Refraction, Acts as Thin Translucent when a Valid Backside isnt found, This is useful for Windows, Opacity acts Differently in this mode<br>
+Remarks: Refraction is not Physicaly accurate as this Version of the renderer cant handle Total Internal Reflection<br>
+Raypath: Continues by Refraction when Hitting this Material<br>
+
+## Thin Translucent
+How to Get:<br>
+- Shading Model: Thin Translucent
+- Blend Mode: Translucent
+- Lighting Mode: Surface ForwardShading
+
+### Usable Material Pins:
+- Base Color
+- Emissive Color
+- Normal (Reflections Only)
+- World Position Offset
+
+Supports: Translucency, Tint, Simplified Reflection<br>
+Remarks: Normal Maps in Refraction are not supported as the Refraction Pipeline is not Complete<br>
+Raypath: Continues by Incident Vector<br>
 
 ## Water
 How to Get:<br>
 - Shading Model: Subsurface (I cant use SingleLayerWater as it messes with the Material Pins)
 - Blend Mode: Translucent
-- Two Sided: Enable if observable from Below
 - Refraction Method: Index of Refraction
 
 ### Usable Material Pins:
 - Base Color
 - Emissive Color
-- Opacity (Used as Absorbtion)
 - Normal
 - World Position Offset
 - IOR
 
 Supports: Translucency, Absorption by Distance, Simplified Refraction<br>
-Remarks: The Raypath Continues by Reflection<br>
+Remarks: Refraction is not Physicaly accurate as this Version of the renderer cant handle Total Internal Reflection<br>
+Raypath: Continues by Reflection<br>
 
-## Unlit Opaque
+## Lit Transparent
 How to Get:<br>
-- Shading Model: Unlit
-- Blend Mode: Opaque
+- Shading Model: Default Lit
+- Blend Mode: Additive (Translucent is already taken by a different Shading Model
+- Lighting Mode: Surface TranslucencyVolume (at least)
 
 ### Usable Material Pins:
-- Emissive Color
-- World Position Offset
-
-Supports: N/A<br>
-Remarks: The Raypath Terminates when Hitting this Material<br>
-
-## Unlit Transparent
-How to Get:<br>
-- Shading Model: Unlit
-- Blend Mode: Translucent
-
-### Usable Material Pins:
+- Base Color
 - Emissive Color
 - Opacity
 - World Position Offset
 
-Supports: Transparency<br> 
-Remarks: Raypath Terminates when Opacity is above Treshold. Raypath Continues along Previous Direction when Opacity is Lower than Treshold<br>
+Supports: Direct Lighting, Ambient Occlusion, Transparency<br>
+Remarks: Intended for special Effects, not too Optimized<br>
+Raypath: Continues by Incident Vector<br>
+
+## Unlit
+How to Get:<br>
+- Shading Model: Unlit
+
+### Usable Material Pins:
+- Emissive Color
+- Opacity (to use, set Blend Mode to Translucent)
+- World Position Offset
+
+Supports: Unlit Lighting, Optional Transparency<br>
+Raypath: On Opaque: Terminates when Hitting this Material. On Transparent: Continues by Incident Vector<br>
