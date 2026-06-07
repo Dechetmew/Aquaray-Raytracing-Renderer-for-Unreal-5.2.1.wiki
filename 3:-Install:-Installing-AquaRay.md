@@ -20,3 +20,10 @@ All From [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unr
 ### Shaders
 - Create a new folder inside Engine\Shaders\Private\RayTracing
 - Place all shaders from [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/tree/main/Engine/Shaders/Private/RayTracing/AquaRay). The full path should look like this: `Engine\Shaders\Private\RayTracing\AquaRay\AquaRay.usf (and the rest)`
+
+### Launching the Project
+- I recommend using the Sample Project to get Familiar with The Renderer
+- If Unreal Engine complains about Project Version, Select "Convert in place"
+- When Loaded (hopefully without explosions), load the emptytestmap level
+- In this version the Renderer is force-Enabled by a console command "r.RayTracing.AquaRay=1". That is temporary. I dont recommend Disabling it in this Build
+- After that select the AquarayController Actor and in the Properties Panel click the "Apply Settings" to Initialize Scene
