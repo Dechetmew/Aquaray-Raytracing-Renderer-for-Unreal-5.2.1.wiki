@@ -1,14 +1,15 @@
 # Installing Old Versions (v12.1 and Lower)
 Note: These versions can have a lot of bugs :)
+Inside the .zip file are shaders and pieces of code that are supposed to replace vannila code
 
 ### DeferredShadingRenderer.h
-- Overwrite RenderRayTracingPrimaryRaysView() Function Declaration at line 1083 with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/DeferredShadingRenderer.h)
+- Overwrite RenderRayTracingPrimaryRaysView() Function Declaration at line 1083
 ### RayTracingDebug.cpp
-- Overwrite the if (DebugVisualizationMode == RAY_TRACING_DEBUG_VIZ_PRIMARY_RAYS) block at line 1680 with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/RayTracing/RayTracingDebug.cpp)
+- Overwrite the if (DebugVisualizationMode == RAY_TRACING_DEBUG_VIZ_PRIMARY_RAYS) block at line 1680
 ### RayTracingPrimaryRays.cpp
-- Overwrite the Whole file with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/RayTracing/RayTracingPrimaryRays.cpp)
+- Overwrite the Whole file
 ### Shaders
-- Add all shaders from [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/tree/main/Engine/Shaders/Private/Raytracing) into Engine/Shaders/Private/RayTracing
+- Add all shaders into Engine/Shaders/Private/RayTracing
 ### Launching Old Sample Projects
 - If Unreal Engine complains about Project Version, Select "Convert in place"<br>
 - When Loaded, load the emptytestmap level<br>
