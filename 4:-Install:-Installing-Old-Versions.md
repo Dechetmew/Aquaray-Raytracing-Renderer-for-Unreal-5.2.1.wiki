@@ -1,4 +1,4 @@
-# Installing Legacy Versions (v12.1 and Lower)
+# Installing Old Versions (v12.1 and Lower)
 Note: These versions can have a lot of bugs :)
 
 ### DeferredShadingRenderer.h
@@ -9,8 +9,7 @@ Note: These versions can have a lot of bugs :)
 - Overwrite the Whole file with [this](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/blob/main/Engine/Source/Runtime/Renderer/Private/RayTracing/RayTracingPrimaryRays.cpp)
 ### Shaders
 - Add all shaders from [here](https://github.com/Dechetmew/Aquaray-Raytracing-Renderer-for-Unreal-5.2.1/tree/main/Engine/Shaders/Private/Raytracing) into Engine/Shaders/Private/RayTracing
-### (Legacy) Launching the Project
-- I recommend using the Sample Project to get Familiar with The Renderer<br>
+### Launching Old Sample Projects
 - If Unreal Engine complains about Project Version, Select "Convert in place"<br>
 - When Loaded, load the emptytestmap level<br>
 - After that select the AquarayController Actor and in the Properties Panel click the "Enable AquaRay" Button to start the Renderer (and hope it doesnt blow up)<br>
