@@ -9,7 +9,7 @@ On each step The Raypath Evaluates the Shading Model:
 - Performs Optional Per-Shading Model Effects
 
 After Termination, It composes the Final Color in Layers back to front. Example:<br>
-`Color = Opaque -> Glass Absorbtion -> Mirror Absorbtion -> Transparent Overlay`
+`Color = Opaque -> Glass Absorbtion -> Mirror Absorbtion -> Transparent Overlay -> Camera`
 
 ```
 DeferredLightingCommon.ush
