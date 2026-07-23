@@ -19,8 +19,3 @@ Engine\Plugins\Experimental\NNI\Source\ThirdParty\ORT_4_1\Private\core\optimizer
 
 ```
 And use Notepad to apply the fix
-
-# Engine Crashes
-### Illegal call to StaticFindObjectFast() while serializing object data or garbage collecting!
-- This sometimes happens to me when Deleting an Actor from the Scene.
-- Fix: TBD
