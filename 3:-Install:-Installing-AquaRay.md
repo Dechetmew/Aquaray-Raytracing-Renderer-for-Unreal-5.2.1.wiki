@@ -1,4 +1,3 @@
-*EDIT: If your Github account is linked to Epic Games Organization, You can download Full 5.2.1 Source with AquaRay here (login required): https://github.com/Dechetmew/MGFX_UnrealEngine/tree/5.2.1-legacy-aquaray-v13.1*
 
 # Installing AquaRay
 
